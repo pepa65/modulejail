@@ -140,7 +140,7 @@ BASELINE_MINIMAL='ext4 xfs btrfs vfat fat nls_cp437 nls_iso8859_1 nls_utf8 tmpfs
 # dm-crypt/LVM, crypto primitives, socket diagnostics (ss/system-monitor),
 # CPU governor, kernel TLS. Default profile.
 # Intent: "Bare-metal or VM Linux server across the mainstream hardware matrix."
-BASELINE_CONSERVATIVE="$BASELINE_MINIMAL virtio virtio_ring virtio_pci virtio_blk virtio_net virtio_scsi virtio_balloon virtio_rng nvme nvme_core ahci libahci libata sd_mod sr_mod scsi_mod usb_storage uas e1000 e1000e igb igc ixgbe r8169 tg3 bnxt_en bnx2 hid hid_generic usbhid i8042 dm_mod dm_crypt dm_mirror aes_generic aesni_intel sha256_generic xts cbc inet_diag tcp_diag udp_diag acpi_cpufreq tls"
+BASELINE_CONSERVATIVE="$BASELINE_MINIMAL virtio virtio_ring virtio_pci virtio_blk virtio_net virtio_scsi virtio_balloon virtio_rng nvme nvme_core ahci libahci libata sd_mod sr_mod scsi_mod usb_storage uas e1000 e1000e igb igc ixgbe r8169 tg3 bnxt_en bnx2 hid hid_generic usbhid i8042 dm_mod dm_crypt dm_mirror aes_generic aesni_intel sha256_generic xts cbc inet_diag tcp_diag udp_diag acpi_cpufreq"
 
 # BASELINE_DESKTOP (CONSERVATIVE + ~69 entries ≈ 129 total):
 # Graphics/DRM, WiFi, Bluetooth (incl. uhid: BlueZ creates Bluetooth mice
